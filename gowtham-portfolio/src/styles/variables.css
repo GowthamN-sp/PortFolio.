@@ -1,0 +1,48 @@
+:root {
+  /* ---- Color: deep terminal-navy base with violet -> cyan signal gradient ---- */
+  --bg-void: #05070d;
+  --bg-base: #0a0e1a;
+  --bg-elevated: #10152459;
+  --bg-panel: #0d1220cc;
+  --bg-panel-solid: #10162a;
+
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-hover: rgba(148, 163, 184, 0.28);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #a7b0c4;
+  --text-muted: #667089;
+
+  --accent-violet: #7c5cff;
+  --accent-violet-soft: #7c5cff33;
+  --accent-blue: #3b82f6;
+  --accent-cyan: #22d3ee;
+  --accent-magenta: #d946ef;
+
+  --gradient-signal: linear-gradient(135deg, #7c5cff 0%, #3b82f6 55%, #22d3ee 100%);
+  --gradient-signal-soft: linear-gradient(135deg, rgba(124, 92, 255, 0.18), rgba(34, 211, 238, 0.12));
+  --gradient-text: linear-gradient(120deg, #a78bfa, #60a5fa 45%, #22d3ee);
+
+  --success: #34d399;
+  --warn: #fbbf24;
+
+  /* ---- Type ---- */
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  /* ---- Layout ---- */
+  --max-width: 1240px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-full: 999px;
+
+  --shadow-soft: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+  --shadow-glow-violet: 0 0 0 1px rgba(124, 92, 255, 0.15), 0 20px 60px -15px rgba(124, 92, 255, 0.35);
+  --shadow-glow-cyan: 0 0 0 1px rgba(34, 211, 238, 0.15), 0 20px 60px -15px rgba(34, 211, 238, 0.3);
+
+  --ease-signature: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --header-height: 76px;
+}
